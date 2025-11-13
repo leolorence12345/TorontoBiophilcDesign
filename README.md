@@ -1,6 +1,16 @@
 # Toronto Metropolitan University - Biophilic Design Interactive Map
 
+![BIOPHILIC DESIGN - TMU CAMPUS](Screenshot%202025-11-12%20211112.png)
+
+*Interactive campus map showcasing biophilic design patterns and the TMU Mood Route*
+
 An interactive web-based mapping application that documents and visualizes biophilic design patterns across the Toronto Metropolitan University (TMU) campus. This project explores how natural elements, lighting, and spatial design contribute to human well-being in educational environments.
+
+## Overview
+
+Biophilic design improves well-being by reducing stress, enhancing creativity, and promoting healing. The '14 Patterns of Biophilic Design' framework explores the relationship between nature, human biology, and the built environment. It offers strategies for incorporating biophilic elements into design applications to benefit individuals and society.
+
+The project features an interactive campus map with clickable nodes for each location, showcasing biophilic design elements including visual connections with nature, dynamic lighting, natural materials, and the designated **TMU Mood Route** - a walking path through campus that highlights biophilic design principles.
 
 ## 🌿 About
 
