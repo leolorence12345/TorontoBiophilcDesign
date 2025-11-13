@@ -12,11 +12,11 @@ Biophilic design improves well-being by reducing stress, enhancing creativity, a
 
 The project features an interactive campus map with clickable nodes for each location, showcasing biophilic design elements including visual connections with nature, dynamic lighting, natural materials, and the designated **TMU Mood Route** - a walking path through campus that highlights biophilic design principles.
 
-## 🌿 About
+##  About
 
 This project is a comprehensive study of biophilic design implementation at TMU, featuring an interactive map that allows users to explore different campus locations and learn about the biophilic patterns present in each space. Biophilic design is an approach that incorporates natural elements, patterns, and processes into the built environment to improve human health and well-being.
 
-## 📍 Features
+##  Features
 
 - **Interactive Campus Map**: Clickable markers on a campus map showing various locations
 - **Location Documentation**: Detailed information about biophilic design patterns in each space
@@ -24,7 +24,7 @@ This project is a comprehensive study of biophilic design implementation at TMU,
 - **Research Resources**: Collection of academic papers and resources on biophilic design
 - **Pattern Analysis**: Documentation of specific biophilic patterns found in each location
 
-## 🗺️ Campus Locations
+##  Campus Locations
 
 The project documents biophilic design patterns in the following locations:
 
@@ -40,7 +40,7 @@ The project documents biophilic design patterns in the following locations:
 - **SLC** - Student Learning Centre
 - **SUN** - Spaces with solar analysis
 
-## 🎨 Biophilic Design Patterns Documented
+##  Biophilic Design Patterns Documented
 
 The project identifies and documents various biophilic design patterns including:
 
@@ -51,7 +51,7 @@ The project identifies and documents various biophilic design patterns including
 5. **Material Connection with Nature**: Use of natural materials and textures
 6. **Complexity and Order**: Patterns that mimic natural complexity
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5** - Structure and layout
 - **CSS3** - Styling and animations
@@ -60,7 +60,7 @@ The project identifies and documents various biophilic design patterns including
 - **Python** - Utility scripts for path generation
 - **Font Awesome** - Icons for markers and UI elements
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 TorontoBiophilcDesign/
@@ -86,7 +86,7 @@ TorontoBiophilcDesign/
 └── mood_routes/            # Mood route documentation
 ```
 
-## 📚 Research Resources
+##  Research Resources
 
 The repository includes several research papers and resources on biophilic design:
 
@@ -98,7 +98,7 @@ The repository includes several research papers and resources on biophilic desig
 - **Guide to living terrace roofs and green roofs.pdf** - Green infrastructure
 - **Glumac-Shanghai-Office-Fall-2016.pdf** - Case study on biophilic office design
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -139,23 +139,23 @@ php -S localhost:8000
 http://localhost:8000/index.html
 ```
 
-## 🎯 Usage
+##  Usage
 
 1. **Explore the Map**: Click on markers on the interactive campus map
 2. **View Descriptions**: Each marker opens a modal with detailed information about biophilic patterns
 3. **Browse Images**: Navigate through image carousels to see visual documentation
 4. **Read Research**: Access PDF resources in the repository for deeper understanding
 
-## 📝 Marker System
+##  Marker System
 
 Each location on the map has interactive markers with different icons:
-- 🔍 **Magnifying Glass** - Investigation/analysis points
-- ❓ **Question Mark** - Inquiry/exploration points
-- 📎 **Paperclip** - Documentation points
-- 💡 **Lightbulb** - Design insights
-- 🔄 **Reply** - Connection/relationship points
+-  **Magnifying Glass** - Investigation/analysis points
+-  **Question Mark** - Inquiry/exploration points
+-  **Paperclip** - Documentation points
+-  **Lightbulb** - Design insights
+-  **Reply** - Connection/relationship points
 
-## 🔧 Utility Scripts
+##  Utility Scripts
 
 ### `generatepath.py`
 
@@ -170,7 +170,7 @@ image_dir = 'path/to/your/image/directory'
 python generatepath.py
 ```
 
-## 🎨 Customization
+##  Customization
 
 ### Adding New Locations
 
@@ -194,7 +194,7 @@ Modify `styles.css` to customize:
 - **Research Papers Included**: 7+ academic resources
 - **Images Documented**: 100+ location photographs
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! If you'd like to add new locations, improve documentation, or enhance functionality:
 
@@ -203,21 +203,21 @@ Contributions are welcome! If you'd like to add new locations, improve documenta
 3. Make your changes
 4. Submit a pull request
 
-## 📄 License
+##  License
 
 [Specify your license here]
 
-## 👥 Authors
+##  Authors
 
 - Project developed for Toronto Metropolitan University biophilic design research
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Toronto Metropolitan University for providing access to campus spaces
 - Research contributors and authors of included papers
 - Biophilic design community for inspiration and guidance
 
-## 📧 Contact
+##  Contact
 
 For questions or inquiries about this project, please open an issue on GitHub.
 
